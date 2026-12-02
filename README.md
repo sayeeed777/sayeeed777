@@ -12,4 +12,4 @@ A calm, ad-free Quran app for reading, studying and memorizing, with translation
 
 Kotlin · Jetpack Compose · TypeScript · React · Next.js · Python · PostgreSQL
 
-[X](https://x.com/Sayeeed07) · contact@openfurqan.com
+contact@openfurqan.com
