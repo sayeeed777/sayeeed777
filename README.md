@@ -1,6 +1,6 @@
 ## Sayeed
 
-I build apps and websites, from the first design to the release.
+I build apps, websites and automation, from the first design to the release.
 
 ### OpenFurqan
 
